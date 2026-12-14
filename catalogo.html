@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Tutienditamix</title>
+    <meta name="description" content="Catálogo de Tutienditamix con productos, precios y disponibilidad por rubro: perfumes, termos, bazar, blanquería y más.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="top-banner">
+        Stock actualizado • Consultá disponibilidad y combos por WhatsApp
+    </div>
+
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-badge">TM</span>
+                Tutiendita<span>mix</span>
+            </a>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú">☰</button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html" class="active">Catálogo</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <div class="section-title">
+            <span class="tag">CATÁLOGO DE STOCK</span>
+            <h1>Productos, precios y <span class="highlight">disponibilidad</span></h1>
+            <p>Tutienditamix es un emprendimiento familiar con variedad en cuidado personal, mate, cocina y hogar. Filtrá por rubro o revisá cada sección.</p>
+        </div>
+
+        <!-- FILTRO POR RUBRO -->
+        <div class="filter-buttons" id="filterButtons">
+            <button class="filter-btn active" data-filter="todos">Todos los rubros</button>
+            <button class="filter-btn" data-filter="perfumes">Perfumes y Fragancias</button>
+            <button class="filter-btn" data-filter="termos">Termos y Vasos Térmicos</button>
+            <button class="filter-btn" data-filter="bazar">Bazar y Herméticos</button>
+            <button class="filter-btn" data-filter="mas">Ollas y Otros</button>
+        </div>
+
+        <!-- 1. PERFUMES Y FRAGANCIAS -->
+        <section class="rubro-section" data-rubro="perfumes">
+            <div class="rubro-header">
+                <h2>1. Perfumes y Fragancias</h2>
+                <span>Líneas Natura Humor, Homem, Essencial y Mary Kay</span>
+            </div>
+            <div class="stock-grid">
+                <article class="stock-card">
+                    <img src="assets/img/kaiakaventura.jpg" alt="Natura Kaiak Aventura">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Kaiak Aventura</h3>
+                        <p class="stock-desc">Ideal para uso diario o regalo.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 46.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/cremaparamanos.jpg" alt="Crema para manos">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Crema Para Manos</h3>
+                        <p class="stock-desc">Crema hidratante para manos de textura ligera y rápida absorción.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 10.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/ekos.jpg" alt="Ekos">
+                    <div class="stock-body">
+                        <span class="status-badge agotado">Agotado</span>
+                        <h3>Perfume Maracuyá Ekos</h3>
+                        <p class="stock-desc">Fragancia frutal. Consultá próxima reposición.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 36.000</strong>
+                            <a href="contacto.html" class="mini-btn">Avisarme</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/protectorsolar.jpg" alt="Protector Solar">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Protector Solar Mary Kay</h3>
+                        <p class="stock-desc">Protección de amplio espectro contra rayos UVA y UVB con textura ligera.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 33.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. TERMOS Y VASOS TÉRMICOS -->
+        <section class="rubro-section" data-rubro="termos">
+            <div class="rubro-header">
+                <h2>2. Termos y Vasos Térmicos</h2>
+                <span>Vasos térmicos tipo Stanley, termos de acero y mates</span>
+            </div>
+            <div class="stock-grid">
+                <article class="stock-card">
+                    <img src="assets/img/vasotermico.jpg" alt="Vaso Térmico Stanley">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Vaso Térmico Stanley</h3>
+                        <p class="stock-desc">Conserva frío y calor por horas, cómodo y resistente.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 25.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/termo.jpg" alt="Termo de acero">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Termo de Acero Inoxidable</h3>
+                        <p class="stock-desc">Ideal para mate o agua caliente todo el día.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 28.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/matestanley.jpg" alt="Mates en stock">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Mates Varios Modelos</h3>
+                        <p class="stock-desc">Prácticos y fáciles de limpiar para todos los días.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 7.500</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. BAZAR Y HERMÉTICOS -->
+        <section class="rubro-section" data-rubro="bazar">
+            <div class="rubro-header">
+                <h2>3. Bazar y Herméticos</h2>
+                <span>Tuppers, bowls, platos y contenedores plásticos de colores</span>
+            </div>
+            <div class="stock-grid">
+                <article class="stock-card">
+                    <img src="assets/img/botellacoral.jpg" alt="Botella Coral">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Botella Tupperware Coral</h3>
+                        <p class="stock-desc">Botella con cierre 100% hermético.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 12.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/platos.jpg" alt="Platos">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Platos</h3>
+                        <p class="stock-desc">Platos playos de cerámica y colores en stock.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 6.500</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/juguera.jpg" alt="Juguera">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Juguera Tupperware</h3>
+                        <p class="stock-desc">Ideal para preparar, conservar y servir jugos o agua.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 15.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. OLLAS Y OTROS -->
+        <section class="rubro-section" data-rubro="mas">
+            <div class="rubro-header">
+                <h2>4. Ollas Essen y Otros</h2>
+                <span>Cocina, blanquería, cortinas y variedades para el hogar</span>
+            </div>
+            <div class="stock-grid">
+                <article class="stock-card">
+                    <img src="assets/img/cacerola.jpg" alt="Olla Essen">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Cacerola Essen</h3>
+                        <p class="stock-desc">Ideal para cocciones diarias y preparaciones a baño María sin usar el horno. Consultá medida.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 354.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/acolchado.jpg" alt="Acolchado">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Acolchado Azul</h3>
+                        <p class="stock-desc">Suave, liviano y perfecto para renovar tu habitación.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 25.500</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/Cortina.jpg" alt="Cortina">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Cortina Color Verde Oscuro</h3>
+                        <p class="stock-desc">Bloquean el paso de la luz y ayudan a mantener la temperatura del ambiente.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 28.500</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <img src="assets/img/climatizador.jpg" alt="Mini Climatizador Portátil">
+                    <div class="stock-body">
+                        <span class="status-badge disponible">Disponible</span>
+                        <h3>Mini Climatizador Portátil</h3>
+                        <p class="stock-desc">Mini air cooler compacto, ideal para escritorio.</p>
+                        <div class="stock-footer">
+                            <strong class="precio">$ 29.000</strong>
+                            <a href="contacto.html" class="mini-btn">Consultar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- TABLA COMPARATIVA -->
+        <section class="section-sm">
+            <div class="section-title">
+                <span class="tag">COMPARATIVA GENERAL</span>
+                <h2>Categorías, Marcas y <span class="highlight">Entrega / Pago</span></h2>
+                <p>Resumen de lo que ofrece cada rubro y cómo coordinamos tu compra.</p>
+            </div>
+
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Categoría</th>
+                            <th>Marcas / Líneas Destacadas</th>
+                            <th>Opciones de Entrega y Pago</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1. Perfumes y Fragancias</strong></td>
+                            <td>Natura (Humor, Homem, Essencial) y Mary Kay</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>2. Cuidado Corporal y Cremas</strong></td>
+                            <td>Natura Ekos (Castaña, Maracuyá), Tododia y desodorantes</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>3. Maquillaje</strong></td>
+                            <td>Labiales, máscaras de pestañas, bases y sombras</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>4. Termos y Vasos Térmicos</strong></td>
+                            <td>Vasos térmicos tipo Stanley, termos de acero y mates</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>5. Bazar y Herméticos</strong></td>
+                            <td>Tuppers, bowls, platos y contenedores de colores</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>6. Ollas y Cocina</strong></td>
+                            <td>Cacerolas con mango y moldes de cocción</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>7. Blanquería</strong></td>
+                            <td>Juegos de sábanas y toallas</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>8. Mini Climatizador Portátil</strong></td>
+                            <td>Mini air cooler portátil para escritorio</td>
+                            <td>Retiro acordado o envío local • Efectivo y transferencia</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="brand-logo">
+                    <span class="logo-badge">TM</span>
+                    Tutiendita<span>mix</span>
+                </a>
+                <p>Perfumería, cosmética, mate, bazar, ollas, blanquería y variedades.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>© 2026 Tutienditamix. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

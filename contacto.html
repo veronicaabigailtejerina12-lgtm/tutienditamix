@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Redes | Tutienditamix</title>
+    <meta name="description" content="Contactate con Tutienditamix por formulario, WhatsApp, Instagram o correo electrónico.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="top-banner">
+        Stock variado en Perfumería, Hogar, Mate y Bazar • Consultá disponibilidad y combos
+    </div>
+
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-badge">TM</span>
+                Tutiendita<span>mix</span>
+            </a>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú">☰</button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="contacto.html" class="active">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <div class="section-title">
+            <span class="tag">CONTACTO Y REDES</span>
+            <h1>Hablemos y armá tu <span class="highlight">consulta</span></h1>
+            <p>Completá el formulario o escribinos por WhatsApp, Instagram o correo electrónico.</p>
+        </div>
+
+        <div class="contact-layout">
+            <div class="form-card">
+                <form id="contactForm" novalidate>
+                    <div class="field">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Escribí tu nombre" required>
+                        <small class="error-text" id="errNombre"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" placeholder="tunombre@correo.com" required>
+                        <small class="error-text" id="errEmail"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="categoria">Categoría de interés *</label>
+                        <select id="categoria" name="categoria" required>
+                            <option value="">Seleccioná una categoría...</option>
+                            <option value="Perfumes y Fragancias">Perfumes y Fragancias (Natura / Mary Kay)</option>
+                            <option value="Cuidado Corporal y Cremas">Cuidado Corporal y Cremas</option>
+                            <option value="Maquillaje">Maquillaje</option>
+                            <option value="Termos y Vasos Térmicos">Termos y Vasos Térmicos</option>
+                            <option value="Bazar y Herméticos">Bazar y Herméticos</option>
+                            <option value="Ollas y Cocina">Ollas y Cocina</option>
+                            <option value="Blanquería">Blanquería</option>
+                            <option value="Mini Climatizador Portátil">Mini Climatizador Portátil</option>
+                        </select>
+                        <small class="error-text" id="errCategoria"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos qué producto buscás, si querés armar un combo o cómo preferís coordinar..." required></textarea>
+                        <small class="error-text" id="errMensaje"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Enviar Consulta</button>
+
+                    <div class="confirm-box hidden" id="confirmBox" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+
+            <aside class="channels-card">
+                <h2>Contacto Directo y Redes</h2>
+                <p>Elegí el canal que te resulte más cómodo para consultar stock y entrega.</p>
+
+                <div class="channels-list">
+                    <a href="https://wa.me/5491100000000?text=Hola%20Tutienditamix%2C%20quiero%20consultar%20por%20un%20producto."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="channel-item channel-whatsapp">
+
+                        <div>
+                            <strong>WhatsApp Directo</strong>
+                            <span>Consultas rápidas y pedidos</span>
+                        </div>
+                    </a>
+
+                    <a href="https://instagram.com"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="channel-item">
+                        <div>
+                            <strong>Instagram</strong>
+                            <span>@tutienditamix</span>
+                        </div>
+                    </a>
+
+                    <a href="mailto:contacto@tutienditamix.com" class="channel-item">
+                        
+                        <div>
+                            <strong>Correo electrónico</strong>
+                            <span>contacto@tutienditamix.com</span>
+                        </div>
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="brand-logo">
+                    <span class="logo-badge">TM</span>
+                    Tutiendita<span>mix</span>
+                </a>
+                <p>Perfumería, cosmética, mate, bazar, ollas, blanquería y variedades.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>© 2026 Tutienditamix. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
